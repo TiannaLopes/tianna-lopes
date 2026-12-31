@@ -2,6 +2,7 @@ import React from 'react';
 import {
   profile,
   education,
+  certifications,
   experience,
   additionalExperience,
   skillGroups,
@@ -21,7 +22,7 @@ function Resume() {
           <span className='section-label'>Resume</span>
           <h2 className='section-title'>Full resume</h2>
           <p className='section-subtitle'>
-            A complete overview of my education, experience, and skills.
+            A complete overview of my experience, education, certifications, and skills.
           </p>
         </Reveal>
 
@@ -41,30 +42,6 @@ function Resume() {
               </a>
             </div>
           </header>
-
-          <div className='resume-block'>
-            <h3 className='resume-block__title'>Education</h3>
-            {education.map((item) => (
-              <div key={item.id} className='resume-entry'>
-                <div className='resume-entry__header'>
-                  <div>
-                    <p className='resume-entry__title'>{item.degree}</p>
-                    <p className='resume-entry__subtitle'>
-                      {item.school}, {item.location}
-                    </p>
-                  </div>
-                  <span className='resume-entry__date'>GPA {item.gpa}</span>
-                </div>
-                {item.honors && (
-                  <ul className='resume-entry__list'>
-                    {item.honors.map((h) => (
-                      <li key={h}>{h}</li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            ))}
-          </div>
 
           <div className='resume-block'>
             <h3 className='resume-block__title'>Work Experience</h3>
@@ -111,6 +88,39 @@ function Resume() {
           </div>
 
           <div className='resume-block'>
+            <h3 className='resume-block__title'>Education & Certifications</h3>
+            {education.map((item) => (
+              <div key={item.id} className='resume-entry'>
+                <div className='resume-entry__header'>
+                  <div>
+                    <p className='resume-entry__title'>{item.degree}</p>
+                    <p className='resume-entry__subtitle'>
+                      {item.school}, {item.location}
+                    </p>
+                  </div>
+                  <span className='resume-entry__date'>
+                    GPA {item.gpa}
+                    {item.expected && ` · ${item.expected}`}
+                  </span>
+                </div>
+                {item.honors && (
+                  <ul className='resume-entry__list'>
+                    {item.honors.map((h) => (
+                      <li key={h}>{h}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+            {certifications.map((cert) => (
+              <div key={cert.id} className='resume-entry'>
+                <p className='resume-entry__title'>{cert.name}</p>
+                <p className='resume-entry__subtitle'>{cert.issuer}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className='resume-block'>
             <h3 className='resume-block__title'>Skills & Interests</h3>
             <div className='resume-entry'>
               <p className='resume-entry__subtitle'>{allSkills.join(' · ')}</p>
@@ -125,8 +135,11 @@ function Resume() {
         </Reveal>
 
         <Reveal delay={180} className='resume-actions no-print'>
-          <button type='button' className='btn btn-primary' onClick={handlePrint}>
-            <i className='bi bi-printer' /> Print / Save as PDF
+          <a href={profile.resumePdf} className='btn btn-primary' download>
+            <i className='bi bi-download' /> Download Resume (PDF)
+          </a>
+          <button type='button' className='btn btn-secondary' onClick={handlePrint}>
+            <i className='bi bi-printer' /> Print
           </button>
         </Reveal>
       </div>

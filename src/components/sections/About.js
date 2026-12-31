@@ -13,24 +13,24 @@ function About() {
         <div className='about__grid'>
           <Reveal className='about__text' delay={80}>
             <p>
-              I'm a software developer with a passion for building engaging, accessible web
-              applications. Currently an Analyst Programmer III at Oregon State University
-              Ecampus, I lead development of scalable platforms that serve tens of thousands of
-              students.
+              I&apos;m a technical product and project leader who still writes code. As a Senior
+              Analyst Programmer at Oregon State University Ecampus, I&apos;m the product owner and
+              technical lead for Group Finder, and I lead a team of 6 developers from backlog
+              through release.
             </p>
             <p>
-              I work closely with instructors and stakeholders to translate real-world needs into
-              technical solutions — from Canvas-integrated course tools to enterprise Angular and
-              React applications. I care deeply about user experience, communication, and writing
-              code that's maintainable for the long term.
+              I work with instructors, instructional designers and stakeholders to turn their needs
+              into clear priorities and working software. I&apos;m a certified Professional Scrum
+              Product Owner (PSPO I) and AWS Certified Cloud Practitioner, and I&apos;m completing a
+              Master of Engineering Management at Oregon State University.
             </p>
           </Reveal>
 
           <div className='about__highlights'>
             {[
-              { value: '50k+', label: 'Students served via Group Finder Platform' },
+              { value: '2,000+', label: 'Students per term using Group Finder, across 40+ courses' },
               { value: '20+', label: 'Interactive course applications delivered' },
-              { value: '4.0', label: "GPA — Master's in Engineering Management" },
+              { value: '4.0', label: 'GPA, Master of Engineering Management' },
             ].map((stat, index) => (
               <Reveal key={stat.value} delay={120 + index * 80}>
                 <div className='card about__stat'>

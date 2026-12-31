@@ -43,15 +43,15 @@ function Contact() {
           <span className='section-label'>Contact</span>
           <h2 className='section-title'>Let's connect</h2>
           <p className='section-subtitle'>
-            Open to collaborations, opportunities, and conversations about software development.
+            Open to collaborations, opportunities, and conversations about product, projects, and software.
           </p>
         </Reveal>
 
         <div className='contact-grid'>
           <Reveal delay={80}>
             <p style={{ color: 'var(--color-text-muted)', lineHeight: 1.75 }}>
-              Whether you're looking for a developer who understands both the technical and human
-              side of software, or just want to say hello — I'd love to hear from you.
+              Whether you're looking for a product or project lead who understands both the
+              technical and human side of software, or just want to say hello — I'd love to hear from you.
             </p>
           </Reveal>
 

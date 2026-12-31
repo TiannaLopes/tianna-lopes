@@ -9,7 +9,7 @@ function Hero() {
         <div className='hero__content hero-animate'>
           <p className='hero__greeting'>Hello, I&apos;m</p>
           <h1 className='hero__title hero__title--cursor'>{profile.name}</h1>
-          <p className='hero__role'>&quot;{profile.title}&quot;</p>
+          <p className='hero__role'>{profile.title}</p>
           <p className='hero__tagline'>{profile.tagline}</p>
 
           <div className='hero__meta'>

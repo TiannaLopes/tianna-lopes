@@ -3,15 +3,15 @@
     "id": 1,
     "name": "Group Finder Platform",
     "organization": "Oregon State University Ecampus",
-    "description": "Led development of a Canvas-integrated Group Finder application adopted by 10+ courses serving 50,000+ students, enabling seamless student group formation within online courses.",
+    "description": "Product owner and technical lead for a Canvas-integrated platform used in 40+ courses by 2,000+ students per term, replacing manual group setup in online courses.",
     "tech": ["Vue.js", "Canvas LMS", "Bootstrap"]
   },
   {
     "id": 2,
-    "name": "Scheduling Platform",
+    "name": "Lecture Studio Scheduler",
     "organization": "Oregon State University Ecampus",
-    "description": "Built a scalable Nuxt.js scheduling platform replacing a legacy PHP/React system, streamlining appointment coordination between professors and Lecture Media Coordinators.",
-    "tech": ["Nuxt.js", "Vue.js", "REST APIs"],
+    "description": "Led a 1.5-year modernization from a legacy PHP/React system to Nuxt.js on AWS, adding booking rules, reassignment and analytics that guide room use and staffing. Used daily by 10+ staff.",
+    "tech": ["Nuxt.js", "Vue.js", "AWS Amplify", "Lambda", "RDS", "Cognito"],
     "images": ["osu-work-10"]
   },
   {
